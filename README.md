@@ -41,7 +41,7 @@ This site curates native plant inventories for specific geographic regions, sele
 data/
 ├── places.json              # Place of Interest metadata (geographic scope, ecosystem, display text)
 ├── plants-auburn-ca.json    # Auburn plant inventory (21 plants)
-├── plants-poway-ca.json     # Poway plant inventory (26 plants)
+├── plants-poway-ca.json     # Poway plant inventory (27 plants)
 └── plants-mira-mesa-ca.json # Mira Mesa plant inventory (19 plants)
 ```
 

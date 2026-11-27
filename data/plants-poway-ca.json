@@ -3670,5 +3670,77 @@
         }
       }
     ]
+  },
+  {
+    "id": "achillea-millefolium",
+    "commonNames": ["Western Yarrow", "Common Yarrow"],
+    "scientificName": "Achillea millefolium",
+    "synonyms": ["Achillea borealis", "Achillea puberula"],
+    "category": "groundcover-perennial",
+    "isKeystone": false,
+    "wildlifeSpeciesSupported": 178,
+    "description": "Flat white flower heads pack hundreds of shallow florets that feed short-tongued bees, hoverflies, and small butterflies from spring through fall, while the ferny foliage hosts lady butterfly caterpillars. A rhizomatous ground layer that holds soil and keeps feeding insects in shade, where most of the scrub palette drops out.",
+    "image": {
+      "url": "",
+      "attribution": "",
+      "iNaturalistUrl": ""
+    },
+    "calscapeUrl": "https://calscape.org/Achillea-millefolium-(Common-Yarrow)",
+    "iNaturalistData": {
+      "taxonId": 52821,
+      "searchUrl": "https://www.inaturalist.org/observations?taxon_id=52821&nelat=33.0652649&nelng=-116.9575429&swlat=32.899128&swlng=-117.103013"
+    },
+    "plantingRequirements": {
+      "sunExposure": "Full Sun, Partial Shade, Deep Shade",
+      "slopeRequirements": "Meadows, openings, and gentle slopes where it can spread; deep roots hold soil on banks",
+      "soilRequirements": "Nearly any soil that isn't constantly wet"
+    },
+    "maintenance": {
+      "wateringSchedule": {
+        "jan": 0, "feb": 0, "mar": 0, "apr": 0,
+        "may": 0, "jun": 0, "jul": 0, "aug": 0,
+        "sep": 0, "oct": 0, "nov": 0, "dec": 0
+      },
+      "wateringNotes": "No summer water once established, which suits the ground under oaks. A single deep soak a month in summer keeps the foliage greener in hot spots away from oak trunks, but it isn't needed.",
+      "pruningMonths": [10, 11],
+      "pruningTask": "Shear spent flower heads and cut back tired foliage",
+      "pruningNotes": "A late-fall cutback refreshes the basal leaves. Divide crowded patches every other year if the center dies out.",
+      "specialNotes": "Spreads by rhizomes and can crowd small neighbors, so use it as a ground layer under trees and in meadows rather than in small mixed beds. Sow seed no deeper than 1/4 inch; it needs light to germinate and no pretreatment."
+    },
+    "phenology": {
+      "bloom": {
+        "months": [4, 5, 6, 7, 8, 9],
+        "colors": ["white"]
+      },
+      "berry": null,
+      "seed": {
+        "months": [7, 8, 9],
+        "description": "Small achenes ripen through summer. Goldfinches shell them from the drying heads, and the plant spreads mostly by rhizomes."
+      },
+      "ecologicalValue": "Long-blooming shallow florets feed short-tongued bees and butterflies, and the foliage hosts lady butterfly caterpillars."
+    },
+    "wildlife": [
+      {
+        "months": [3, 4, 5, 6, 7],
+        "species": "Painted Lady butterfly",
+        "activity": "caterpillar-host",
+        "notes": "Caterpillars feed on the ferny foliage, and the adults nectar at the flat white heads.",
+        "image": { "url": "", "attribution": "", "iNaturalistUrl": "" }
+      },
+      {
+        "months": [4, 5, 6, 7, 8, 9],
+        "species": "Bombus vosnesenskii (Yellow-faced Bumble Bee)",
+        "activity": "nectar-pollen",
+        "notes": "Workers visit the shallow disc florets through the long bloom.",
+        "image": { "url": "", "attribution": "", "iNaturalistUrl": "" }
+      },
+      {
+        "months": [7, 8, 9],
+        "species": "Lesser Goldfinch",
+        "activity": "eating-seeds",
+        "notes": "Clings to drying heads and shells the achenes.",
+        "image": { "url": "", "attribution": "", "iNaturalistUrl": "" }
+      }
+    ]
   }
 ]

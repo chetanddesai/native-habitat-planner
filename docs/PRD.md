@@ -503,6 +503,7 @@ The following genera are designated as keystone by the National Wildlife Federat
 | 24  | *Phacelia parryi*                    | Parry's Phacelia      | Groundcover — Annual    | No       | 192 obs; 9 wildlife spp; stunning purple blooms; top pollinator plant                     |
 | 25  | *Penstemon spectabilis*              | Showy Penstemon       | Herbaceous Perennial    | No       | 134 obs; 13 wildlife spp; dual hummingbird + bumblebee magnet; fills spring nectar gap    |
 | 26  | *Helianthus gracilentus*             | Slender Sunflower     | Herbaceous Perennial    | Yes      | Keystone genus (*Helianthus*); 92 obs (30× *H. annuus* locally); 58 caterpillar spp, 41 specialist bees |
+| 27  | *Achillea millefolium*               | Western Yarrow        | Groundcover — Perennial | No       | Takes full shade and no summer water, so it holds the ground under an oak as the canopy closes; flat white heads feed bees and butterflies spring through fall; the only yarrow observed in Poway (4 obs) |
 
 
 ### 6.2 Auburn, CA — Sierra Foothills Oak Woodland
@@ -698,7 +699,7 @@ The section should be brief and welcoming to non-technical users (GitHub issues 
 
 ## 12. Success Criteria
 
-- Poway, CA inventory: 20 plants populated with complete data
+- Poway, CA inventory: 27 plants populated with complete data
 - Auburn, CA inventory: 20 plants populated with complete data
 - Mira Mesa, CA inventory: 19 plants populated with complete data
 - Place of Interest selector switches all content and API calls correctly
