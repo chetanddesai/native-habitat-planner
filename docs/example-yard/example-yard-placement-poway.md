@@ -14,8 +14,9 @@ This is an illustration, not a construction plan. Mature sizes are from Calscape
 
 - [`ChaylaFront.png`](ChaylaFront.png) is the top view of the front bed south of the driveway, 33 × 23 ft. It marks the plants already in the bed, with the young Engelmann Oak drawn at its expected size in year 5.
 - [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png) is this plan drawn on `ChaylaFront.png`: each new plant in the front bed is a circle at its mature width, with a legend of what goes where and why.
-- [`ChaylaSide.png`](ChaylaSide.png) is the front bed north of the driveway, 14 × 23 ft. North is to the right, which puts the driveway (south) on the left.
-- **Assumed for both drawings:** the street (east) runs along the bottom edge and the house (west) along the top, with north to the right in `ChaylaFront.png` too. Both dry streams start at the top edge and drain toward the street, which fits an east-facing slope.
+- [`ChaylaSide.png`](ChaylaSide.png) is the front bed north of the driveway, 14 × 23 ft. North is to the right, which puts the driveway (south) on the left. Its top edge is a side-yard fence, not the house.
+- [`ChaylaSideFilled.png`](ChaylaSideFilled.png) is this plan drawn on `ChaylaSide.png`: each new plant is a circle at its mature width, with a legend of what goes where and why.
+- **Assumed for both drawings:** the street (east) runs along the bottom edge, with north to the right. The house is the top edge of the front drawing. The side bed's top edge is the fence. Both dry streams start at the top edge and drain toward the street, which fits an east-facing slope.
 
 Measurements below are scaled from the drawings' dimension lines and are approximate.
 
@@ -23,15 +24,16 @@ Measurements below are scaled from the drawings' dimension lines and are approxi
 
 | Feature | Where | Treatment |
 | --- | --- | --- |
-| House | Top edge of both drawings | Backdrop for the tallest plants. The first 5 ft is gravel with California Poppy. See [Fire check](#fire-check). |
+| House | Top edge of the front drawing | Backdrop for the tallest plants. The first 5 ft is gravel with California Poppy. See [Fire check](#fire-check). |
+| Side-yard fence | Top edge of the side drawing | Planted up to it. This edge is not the house, so the 5-ft fire strip does not apply. |
 | Driveway | Between the two beds | Main viewpoint for the side bed |
 | Front-bed dry stream | Enters at the house edge 7–9.5 ft from the south edge. Runs north as the upper leg, turns in a hairpin about 2.5 ft short of the north edge, and runs back south along the street side as the lower leg, ending in a basin in the southeast corner. About 210 sq ft with the basin. | Cobble channel, not planted. The basin is a seasonal wet spot. |
 | Side-bed channel | 3–4 ft wide along the driveway edge, ending in a foot-shaped basin 2 ft from the street. About 90 sq ft. | Same as the front stream |
 | Rectangle in the front bed's northwest corner | 6 ft × 8 ft 8½ in, not labeled | Kept clear |
-| Guides in the side bed's northwest corner | Mark off 4 × 5 ft, not labeled | Kept clear |
-| Existing plants | Engelmann Oak sapling, Tango Mandarin, bottlebrush, San Diego Sunflower, and Red Bush Monkeyflower, marked on `ChaylaFront.png` | Kept. See [Existing plants](#existing-plants) |
+| Guides in the side bed's northwest corner | 4 ft down from the fence and 5 ft in from the north edge | Dimension lines. The Mission Manzanita stands in this corner. |
+| Existing plants | Engelmann Oak sapling, Tango Mandarin, bottlebrush, San Diego Sunflower, and Red Bush Monkeyflower, marked on `ChaylaFront.png`, plus the Myer Lemon on `ChaylaSide.png` | Kept. See [Existing plants](#existing-plants) |
 
-Both streams start at the house edge, likely at a downspout (assumed). Their basins are the only places in Zone 1 where water collects: wet after storms, dry by summer.
+The front stream starts at the house edge, likely at a downspout (assumed). The side channel starts at the fence. Their basins are the only places in Zone 1 where water collects: wet after storms, dry by summer.
 
 No underground utility lines run through the lot.
 
@@ -50,7 +52,7 @@ No underground utility lines run through the lot.
 | Basin | Wet after winter storms, dry by summer | Narrowleaf Milkweed, which also takes Dry or Low |
 | Moist | Two deep soaks a month | Blue Elderberry, and Arroyo Willow, which needs the soil kept moist |
 
-**Spacing.** Each plant is a circle at its mature width, and neighbors go one width apart so the circles just touch. Counts come from area: one plant per square that is one width on a side. California Buckwheat is 3 ft wide, so a 27 sq ft patch holds 3. In the front bed, the circles are fitted on [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png) instead.
+**Spacing.** Each plant is a circle at its mature width, and neighbors go one width apart so the circles just touch. Counts come from area: one plant per square that is one width on a side. California Buckwheat is 3 ft wide, so a 27 sq ft patch holds 3. In the two beds with drawings, the circles are fitted on [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png) and [`ChaylaSideFilled.png`](ChaylaSideFilled.png) instead.
 
 **Layers.** Floor: groundcovers, annuals, and low perennials. Furnishings: small shrubs and taller perennials. Walls: large shrubs and trees, or the tallest small shrubs where a bed has no large ones. Heights step up from the main viewpoint toward the back.
 
@@ -58,7 +60,7 @@ No underground utility lines run through the lot.
 
 **Style.** Organic curves that follow the dry streams, asymmetric balance, and single-species drifts, in every zone. The exception is Zone 1's two sage scrub groups. Black Sage, California Sagebrush, California Buckwheat, and Short-winged Deerweed grow together in the wild, so there they mingle, with one or two of each per group.
 
-**Repetition and focal points.** The same plants carry across zones: Black Sage, California Sagebrush, California Buckwheat, and Golden Yarrow in Zones 1 and 4; Red Bush Monkeyflower, California Fuchsia, and Caterpillar Scorpionweed in 1 and 3; Narrowleaf Milkweed, California Poppy, Short-winged Deerweed, and Arroyo Lupine in 1 and 2; and a yellow sunflower in three zones (Bush Sunflower and the existing San Diego Sunflower in 1, Slender Sunflower in 2, San Diego Sunflower in 4). Red California Fuchsia is the focal plant, massed along the street under the bottlebrush.
+**Repetition and focal points.** The same plants carry across zones: Black Sage, California Sagebrush, California Buckwheat, and Golden Yarrow in Zones 1 and 4; Red Bush Monkeyflower, California Fuchsia, and Caterpillar Scorpionweed in 1 and 3; Narrowleaf Milkweed, California Poppy, Short-winged Deerweed, and Arroyo Lupine in 1 and 2; Mission Manzanita in Zones 1 and 4; and a yellow sunflower in three zones (the existing San Diego Sunflower in 1, Slender Sunflower in 2, San Diego Sunflower in 4). Red California Fuchsia is the focal plant, massed along the street under the bottlebrush.
 
 ---
 
@@ -114,7 +116,7 @@ Mature height and width are from Calscape. Spacing is the on-center distance, an
 
 **Light:** Full Sun, 6+ hours and mostly morning, since the house to the west cuts off the late afternoon sun. Dappled Light under the bottlebrush. The bottlebrush is 15 ft tall, and its morning shadow reaches the house from fall through winter, when the sun stays low. In summer the morning sun clears it within a few hours of sunrise. The shadow falls toward the house, so the north end of the bed stays sunny, and the plants between the bottlebrush and the house take full sun or part shade. Under the young oak, the shade grows each year (see 1.5). **Water:** Dry on the banks, Basin in the two basins, and regular water for the mandarin only. **Community:** coastal sage scrub. **Drawings:** [`ChaylaFront.png`](ChaylaFront.png), [`ChaylaSide.png`](ChaylaSide.png).
 
-**Palette: 9 long-lived natives** across about 1,080 sq ft: Engelmann Oak and San Diego Sunflower (both already planted), Black Sage, California Sagebrush, California Buckwheat, Bush Sunflower, Red Bush Monkeyflower, California Fuchsia, and Narrowleaf Milkweed. **Western Yarrow**, sown from seed around the oak, is a perennial that takes the shade and stays on after the scrub thins. **Plus 6 shorter-lived ones:** Golden Yarrow, which can be short-lived but reseeds if a few dried heads are left; Showy Penstemon and Short-winged Deerweed, which live about 5–10 years and cover the ground while the oak grows; and California Poppy, Arroyo Lupine, and Caterpillar Scorpionweed from seed. No other trees or large shrubs go in: there's no room, and the water and sewer lines to a house usually cross the front yard.
+**Palette: 9 long-lived natives** across about 1,080 sq ft: Engelmann Oak and San Diego Sunflower (both already planted), Black Sage, California Sagebrush, California Buckwheat, Mission Manzanita, Red Bush Monkeyflower, California Fuchsia, and Narrowleaf Milkweed. **Western Yarrow**, sown from seed around the oak, is a perennial that takes the shade and stays on after the scrub thins. **Plus 6 shorter-lived ones:** Golden Yarrow, which can be short-lived but reseeds if a few dried heads are left; Showy Penstemon and Short-winged Deerweed, which live about 5–10 years and cover the ground while the oak grows; and California Poppy, Arroyo Lupine, and Caterpillar Scorpionweed from seed. The one large shrub is the Mission Manzanita against the side-bed fence. No trees are added: there's no room, and the water and sewer lines to a house usually cross the front yard.
 
 **Color.** The open bank is warm. Orange poppies, yellow deerweed and golden yarrow, the existing San Diego Sunflower, and red-orange monkeyflower bloom in spring, and red fuchsia blooms July–November. Purple penstemon, lupine, and black sage's pale lavender are the cool colors. White western yarrow blooms around the oak from spring through fall. Buckwheat's cream flowers, which age to rust, are the neutral in both beds. The sage scrub adds foliage contrast: silver sagebrush and golden yarrow against black sage's dark green. Something is in bloom from February through November.
 
@@ -184,14 +186,14 @@ Penstemon, golden yarrow, and the sage scrub need full sun, so they stay out fro
 
 The channels stay cobble so they can carry water. Planting follows the moisture from wet to dry:
 
-- **Basin floors.** Narrowleaf Milkweed, about 1.5 ft apart: 9 in the open part of the front basin (about 24 of its 36 sq ft) and 11 in the side basin (about 33 sq ft). The inventory calls for "swales, meadow pockets... where winter moisture lingers but crowns dry by summer," and says it "tolerates seasonal saturation." These two drifts and the one in Zone 2 are the yard's Monarch host patches.
+- **Basin floors.** Narrowleaf Milkweed, about 1.5 ft apart: 9 in the open part of the front basin (about 24 of its 36 sq ft) and 7 in the side basin, fitted on the drawing. The inventory calls for "swales, meadow pockets... where winter moisture lingers but crowns dry by summer," and says it "tolerates seasonal saturation." These two drifts and the one in Zone 2 are the yard's Monarch host patches.
 - **Shoulders.** Red Bush Monkeyflower along both legs on the tongue's lower half, and Showy Penstemon along both legs at its north end, all above the line where water stands. Penstemon has to avoid "low spots that stay wet in warm weather." The two black sages are rooted on the bank and lean out over the cobble, one near the hairpin and one at the head of the stream.
 - **Outer edge.** The north sage scrub group follows the outside of the hairpin, and golden yarrow and fuchsia follow the lower leg down to the street.
 - **Under the mandarin.** The mandarin overhangs the top of the front basin. Leave that part to it: milkweed needs full sun.
 
 California Buckwheat and California Fuchsia are both intolerant of soggy clay, and the inventory says to keep Golden Yarrow out of "wet winter pockets," so they all stay out of the basins.
 
-**Phytoremediation (conditional).** If a soil test shows lead or other heavy metals, the ruleset calls for phytoremediators in that spot. The likeliest spot is the side bed's channel, which takes driveway runoff. Bush Sunflower and California Buckwheat are on the ruleset's list and already in this zone, so a drift of each can move onto the channel banks.
+**Phytoremediation (conditional).** If a soil test shows lead or other heavy metals, the ruleset calls for phytoremediators in that spot. The likeliest spot is the side bed's channel, which takes driveway runoff. California Buckwheat is on the ruleset's list and already in this zone, so a drift of it can move onto the channel banks.
 
 ### Zone 1.4 — North of the driveway
 
@@ -199,14 +201,17 @@ California Buckwheat and California Fuchsia are both intolerant of soggy clay, a
 
 | Plant | Where | Layer | Count |
 | --- | --- | --- | --- |
-| California Fuchsia | Street edge below the basin, and the basin's street-side rim | Floor | 7 |
-| Caterpillar Scorpionweed | Sown between the monkeyflowers | Floor | Seed |
-| Red Bush Monkeyflower | South face, a 3-ft band along the channel | Furnishings | 5 |
-| Narrowleaf Milkweed | The basin (see 1.3) | Furnishings | 11 |
+| Mission Manzanita | Northwest corner, against the fence | Walls | 1 |
 | California Buckwheat | North edge, at the street end beside the basin | Walls | 3 |
-| Bush Sunflower | North edge, at the house end | Walls | 3 |
+| Narrowleaf Milkweed | The basin (see 1.3) | Furnishings | 7 |
+| California Fuchsia | Street edge below the basin | Floor | 3 |
 
-From the driveway, the layers run from the channel to the monkeyflower to the buckwheat and bush sunflower along the north edge. From the street, they run from fuchsia to the basin to buckwheat to bush sunflower near the house. The street-edge fuchsia repeats the front bed's, so the two beds read as one yard. The 4 × 5 ft area in the northwest corner stays clear. Showy Penstemon isn't used here: Calscape lists it for full sun only. Woody plants start 5 ft from the house, so the bush sunflower at the house end shifts out to clear the fire strip, and the first 5 ft is gravel with poppy seed.
+The circles are fitted on [`ChaylaSideFilled.png`](ChaylaSideFilled.png). The Myer Lemon, about 8 ft across, already occupies the middle of the bed and sits on the channel bank. It is the one watered plant here, so dry plants stay 1 ft outside its canopy.
+
+From the driveway, the layers run from the channel to the manzanita at the fence. From the street, they run from fuchsia to the basin to buckwheat, with the manzanita at the back. The street-edge fuchsia repeats the front bed's, so the two beds read as one yard. Showy Penstemon isn't used here: Calscape lists it for full sun only.
+
+- **Mission Manzanita:** "excellent on south-facing chaparral exposures," and this bank drops south toward the channel. No summer water once established, and summer water at the crown causes root rot, so the circle stays 1 ft outside the lemon. Drawn at 7 ft, inside its 5–20 ft width: that is the largest circle that touches the fence and the north edge without entering the lemon's watered zone. A 10-ft circle would. Laurel Sumac is 20 ft wide, so it would cover the bed. Woollyleaf Ceanothus wants a moister, cooler slope and dries out here.
+- **Left out.** The lemon covers the channel bank, so the 3-ft monkeyflower band and a drift of three bush sunflowers no longer fit. The strip between the channel and the manzanita is too narrow for a drift of three.
 
 ### Zone 1.5 — Succession around the oak
 
@@ -232,7 +237,7 @@ As the canopy spreads, the ground under it goes from full sun to shade, so it's 
 
 **Long-term size.** At 90 ft across, a mature Engelmann Oak would cover this whole bed and the house. Its trunk is about 4 ft from the south property line and 9 ft from the house, so its branches will reach over both. Once they do, the Zone 0 rules ask for the branches to be at least 5 ft above the roof and 1 ft off the walls (see [Fire check](#fire-check)).
 
-**Zone 1 total:** about 72 new plants around the 5 existing ones, 43 in the front bed and 29 north of the driveway, plus the seeded poppy, lupine, yarrow, and scorpionweed.
+**Zone 1 total:** about 57 new plants around the 6 existing ones, 43 in the front bed and 14 north of the driveway, plus the seeded poppy, lupine, yarrow, and scorpionweed.
 
 ---
 
@@ -352,22 +357,22 @@ The state Board of Forestry approved Zone 0 rules for the first 5 ft around a ho
 - The rest of the 5 ft can hold only well-kept non-woody plants under 18 in, in small, spaced groups. From this list, California Poppy fits. The rule names poppies.
 - No new trees within 5 ft. An existing tree can stay if it's kept free of dead wood and low branches, with its branches at least 5 ft above the roof and 1 ft off the walls.
 
-The 5 ft next to the house is gravel with California Poppy sown through it, in every zone, and woody plants start beyond it. In Zone 1 the stream's upper leg runs only 6–9 ft from the house, so that strip takes the whole band between the house and the stream: the bush sunflower comes out of it, and the oak's house side gets no deerweed. The oak, mandarin, and bottlebrush all stand more than 5 ft from the house. The oak's canopy reaches the gravel line around year 6 and the roof around year 14, and from then on it needs the tree clearances. Any woody plant within 5 ft of the house in Zones 2, 3, and 4 moves out. For the irrigated buffer, set the drip to one deep soak a month in summer, and keep it out from under the oak's canopy. That's the most Calscape allows for most of these plants, and Black Sage, California Buckwheat, and Toyon do better with none.
+The 5 ft next to the house is gravel with California Poppy sown through it, and woody plants start beyond it. The side bed's top edge is a fence, not the house, so that bed is planted up to the fence. In Zone 1 the stream's upper leg runs only 6–9 ft from the house, so that strip takes the whole band between the house and the stream, and the oak's house side gets no deerweed. The oak, mandarin, and bottlebrush all stand more than 5 ft from the house. The oak's canopy reaches the gravel line around year 6 and the roof around year 14, and from then on it needs the tree clearances. Any woody plant within 5 ft of the house in Zones 2, 3, and 4 moves out. For the irrigated buffer, set the drip to one deep soak a month in summer, and keep it out from under the oak's canopy. That's the most Calscape allows for most of these plants, and Black Sage, California Buckwheat, and Toyon do better with none.
 
 ---
 
 ## Checklist
 
 - **Zone assignments.** Zones 1–4 pass: every plant sits in an area that matches its light class and water zone. In Zone 1, the ground by the bottlebrush gets plants that take full sun or part shade, and the mandarin's watered circle is kept apart from the Dry plants. The sage scrub around the oak passes while the oak is small and fails as its canopy closes, so it's planned to come out (see 1.5). Western yarrow, sown in the gaps, takes the shade and no summer water, so it stays. Zone 5 fails for Arroyo Willow, which needs full sun.
-- **Collision.** Front-bed counts come from fitting the mature-width circles on [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png), and the side bed's from its measured areas, using the spacing rule. The oak is planned at its year-5 size, and 1.5 shows when it reaches the property line, the mandarin, the bottlebrush, and the house. Zones 2–5 have spacing and drift sizes, and their counts wait for drawings.
+- **Collision.** Front-bed counts come from fitting the mature-width circles on [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png), and the side bed's from [`ChaylaSideFilled.png`](ChaylaSideFilled.png). The oak is planned at its year-5 size, and 1.5 shows when it reaches the property line, the mandarin, the bottlebrush, and the house. Zones 2–5 have spacing and drift sizes, and their counts wait for drawings.
 - **Layering.** Zones 1–4 pass, low in front and tall behind from each main viewpoint. The one exception is Zone 1's existing bottlebrush, which stands near the street, so its understory is layered around it. Zone 5 fails until it has a floor and a mid layer.
-- **Constraints.** No utility lines run through the lot, so the trees clear that check. The [Fire check](#fire-check) applies: the 5 ft next to the house is gravel and poppy, and woody plants start beyond it.
+- **Constraints.** No utility lines run through the lot, so the trees clear that check. The [Fire check](#fire-check) applies to the house: the 5 ft next to it is gravel and poppy, and woody plants start beyond it. The side bed's fence line is planted.
 
 ---
 
 ## Summary table
 
-"Also suits" lists other zones whose light and water fit the plant. Zone 1 is left off for the trees and large shrubs, since it has no room for more.
+"Also suits" lists other zones whose light and water fit the plant. Zone 1 is left off for the trees and the other large shrubs. The side bed holds one, the Mission Manzanita.
 
 | Plant | Category | Keystone | Wildlife Spp. | Zones used | Also suits |
 | --- | --- | --- | --- | --- | --- |
@@ -377,14 +382,14 @@ The 5 ft next to the house is gravel with California Poppy sown through it, in e
 | Toyon (*H. arbutifolia*) | Large Shrub | Yes | 96 | 3 | 4 |
 | Blue Elderberry (*S. mexicana*) | Large Shrub | Yes | 94 | 5 | — |
 | Woollyleaf Ceanothus (*C. tomentosus*) | Large Shrub | Yes | 83 | 3 | — |
-| Mission Manzanita (*X. bicolor*) | Large Shrub | Yes | 52 | 4 | — |
+| Mission Manzanita (*X. bicolor*) | Large Shrub | Yes | 52 | 1, 4 | — |
 | Desert Broom (*B. sarothroides*) | Large Shrub | Yes | 48 | 2 | 4 |
 | Laurel Sumac (*M. laurina*) | Large Shrub | No | 42 | 4 | — |
 | White Sage (*S. apiana*) | Small Shrub | Yes | 86 | 4 | 1 |
 | California Sagebrush (*A. californica*) | Small Shrub | Yes | 64 | 1, 4 | 2 |
 | Black Sage (*S. mellifera*) | Small Shrub | Yes | 61 | 1, 4 | 2 |
 | California Buckwheat (*E. fasciculatum*) | Small Shrub | Yes | 52 | 1, 4 | 2 |
-| Bush Sunflower (*E. californica*) | Small Shrub | No | 43 | 1 | 2, 4 |
+| Bush Sunflower (*E. californica*) | Small Shrub | No | 43 | — | 2, 4 |
 | Red Bush Monkeyflower (*D. puniceus*) | Small Shrub | No | 38 | 1, 3 | — |
 | San Diego Sunflower (*B. laciniata*) | Small Shrub | No | 34 | 1 (existing), 4 | 2 |
 | Narrowleaf Milkweed (*A. fascicularis*) | Herb. Perennial | Yes | 286 | 1, 2 | — |
