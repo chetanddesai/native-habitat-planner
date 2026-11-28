@@ -2,7 +2,7 @@
 
 A worked example of placing all 27 plants from [`data/plants-poway-ca.json`](../../data/plants-poway-ca.json) on one Poway lot with five planting zones. The layout follows [`design-principles.md`](design-principles.md): map the fixed features first, sort each area by light and water, space plants at their mature width, layer them from front to back, group plants that grow together in the wild, and keep the palette small.
 
-Zone 1 has drawings, so it gets drift positions and plant counts. Zones 2–5 have no drawings yet. They get the palette, layers, spacing, and drift sizes, and their counts come when a site plan is added.
+Zone 1's placement is [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png) and [`ChaylaSideFilled.png`](ChaylaSideFilled.png). Each new plant is a circle at its mature width, and the legend on each drawing says what goes where. The Zone 1 sections below explain those choices. Zones 2–5 have no drawings yet. They get the palette, layers, spacing, and drift sizes, and their counts come when a site plan is added.
 
 This is an illustration, not a construction plan. Mature sizes are from Calscape, and summer watering is from the inventory's watering schedules.
 
@@ -47,7 +47,7 @@ No underground utility lines run through the lot.
 
 | Water zone | Summer water once established | Plants |
 | --- | --- | --- |
-| Dry | None, apart from a rescue soak in a heat wave | The other 22 |
+| Dry | None, apart from a rescue soak in a heat wave | The other 23 |
 | Low | One deep soak a month, June–September | Slender Sunflower |
 | Basin | Wet after winter storms, dry by summer | Narrowleaf Milkweed, which also takes Dry or Low |
 | Moist | Two deep soaks a month | Blue Elderberry, and Arroyo Willow, which needs the soil kept moist |
@@ -114,7 +114,7 @@ Mature height and width are from Calscape. Spacing is the on-center distance, an
 
 ## Zone 1 — Front of the house
 
-**Light:** Full Sun, 6+ hours and mostly morning, since the house to the west cuts off the late afternoon sun. Dappled Light under the bottlebrush. The bottlebrush is 15 ft tall, and its morning shadow reaches the house from fall through winter, when the sun stays low. In summer the morning sun clears it within a few hours of sunrise. The shadow falls toward the house, so the north end of the bed stays sunny, and the plants between the bottlebrush and the house take full sun or part shade. Under the young oak, the shade grows each year (see 1.5). **Water:** Dry on the banks, Basin in the two basins, and regular water for the mandarin only. **Community:** coastal sage scrub. **Drawings:** [`ChaylaFront.png`](ChaylaFront.png), [`ChaylaSide.png`](ChaylaSide.png).
+**Light:** Full Sun, 6+ hours and mostly morning, since the house to the west cuts off the late afternoon sun. Dappled Light under the bottlebrush. The bottlebrush is 15 ft tall, and its morning shadow reaches the house from fall through winter, when the sun stays low. In summer the morning sun clears it within a few hours of sunrise. The shadow falls toward the house, so the north end of the bed stays sunny, and the plants between the bottlebrush and the house take full sun or part shade. Under the young oak, the shade grows each year (see 1.5). **Water:** Dry on the banks, Basin in the two basins, and regular water for the mandarin and the Myer lemon only. **Community:** coastal sage scrub. **Placement:** [`ChaylaFrontFilled.png`](ChaylaFrontFilled.png), [`ChaylaSideFilled.png`](ChaylaSideFilled.png). The blank drawings underneath are [`ChaylaFront.png`](ChaylaFront.png) and [`ChaylaSide.png`](ChaylaSide.png).
 
 **Palette: 9 long-lived natives** across about 1,080 sq ft: Engelmann Oak and San Diego Sunflower (both already planted), Black Sage, California Sagebrush, California Buckwheat, Mission Manzanita, Red Bush Monkeyflower, California Fuchsia, and Narrowleaf Milkweed. **Western Yarrow**, sown from seed around the oak, is a perennial that takes the shade and stays on after the scrub thins. **Plus 6 shorter-lived ones:** Golden Yarrow, which can be short-lived but reseeds if a few dried heads are left; Showy Penstemon and Short-winged Deerweed, which live about 5–10 years and cover the ground while the oak grows; and California Poppy, Arroyo Lupine, and Caterpillar Scorpionweed from seed. The one large shrub is the Mission Manzanita against the side-bed fence. No trees are added: there's no room, and the water and sewer lines to a house usually cross the front yard.
 
@@ -130,13 +130,17 @@ Five plants are already in the front bed. They stay, and the new plants go aroun
 | --- | --- | --- | --- |
 | Engelmann Oak (*Q. engelmannii*), a sapling | South strip, about 4 ft from the south edge and 9 ft from the house | About 6 ft at year 5, as drawn. Up to 90 ft at maturity | The south end's long-term canopy tree, planted around in stages (see 1.5) |
 | Bottlebrush (not native) | Lower half of the tongue, about 14 ft from the south edge and 17 ft from the house | About 10 ft across, 15 ft tall | The wall for its own understory (see 1.2). It's mature, so the canopy stays about 10 ft. |
-| Tango Mandarin (not native) | Top of the basin, about 7.5 ft from the south edge and 17 ft from the house | About 6 ft | The one plant in Zone 1 with regular summer water. Its drip stays inside its canopy, nothing is planted under it, and Dry plants stay at least 1 ft outside it |
+| Tango Mandarin (not native) | Top of the basin, about 7.5 ft from the south edge and 17 ft from the house | About 6 ft | The watered plant in the front bed. Its drip stays inside its canopy, nothing is planted under it, and Dry plants stay at least 1 ft outside it |
 | San Diego Sunflower (*B. laciniata*), labeled Tornleaf Goldeneye | Street strip, about 2 ft from the north edge | About 4 ft | Already on the inventory. Its yellow joins the north end |
 | Red Bush Monkeyflower (*D. puniceus*) | Street strip, beside the San Diego Sunflower | About 3 ft | The golden yarrow drift and the north sage scrub group work around it and the sunflower |
 
 The mandarin sits about 9 ft downslope of the oak, so its summer water drains away from the oak's trunk. That holds until the oak's canopy reaches it, around year 10 (see 1.5). The bottlebrush and mandarin canopies overlap.
 
+The Myer Lemon is already in the side bed, about 8 ft across, on the channel bank. It is the watered plant there. On [`ChaylaSideFilled.png`](ChaylaSideFilled.png) the blue dashes sit 1 ft outside its canopy, and the dry plants stay outside them.
+
 ### Zone 1.1 — From the street
+
+[`ChaylaFrontFilled.png`](ChaylaFrontFilled.png) is this bed. The notes here are the reasons behind the circles.
 
 The front bed, seen from the street. The stream's two legs split it into three bands, and each band is one layer. The land inside the U is the tongue: about 9 ft wide at the south end, narrowing to 2.4 ft at the hairpin. Along the south property line, a 7-ft strip runs from the house down to the basin. The oak stands in that strip, the mandarin at the top of the basin, and the bottlebrush on the tongue's lower half.
 
@@ -197,7 +201,7 @@ California Buckwheat and California Fuchsia are both intolerant of soggy clay, a
 
 ### Zone 1.4 — North of the driveway
 
-[`ChaylaSide.png`](ChaylaSide.png). The bank that drops south to the channel faces the driveway. It's the same condition as Zone 3: a south-facing slope in part shade. The rest of the bed faces east like the front bed and gets full sun. Every plant on the south face also takes full sun, so the plan holds if that face turns out sunnier.
+[`ChaylaSideFilled.png`](ChaylaSideFilled.png) is this bed. [`ChaylaSide.png`](ChaylaSide.png) is the blank drawing underneath. The bank that drops south to the channel faces the driveway. It's the same condition as Zone 3: a south-facing slope in part shade. The rest of the bed faces east like the front bed and gets full sun. Every plant on the south face also takes full sun, so the plan holds if that face turns out sunnier.
 
 | Plant | Where | Layer | Count |
 | --- | --- | --- | --- |
@@ -206,11 +210,14 @@ California Buckwheat and California Fuchsia are both intolerant of soggy clay, a
 | Narrowleaf Milkweed | The basin (see 1.3) | Furnishings | 7 |
 | California Fuchsia | Street edge below the basin | Floor | 3 |
 
-The circles are fitted on [`ChaylaSideFilled.png`](ChaylaSideFilled.png). The Myer Lemon, about 8 ft across, already occupies the middle of the bed and sits on the channel bank. It is the one watered plant here, so dry plants stay 1 ft outside its canopy.
+The Myer Lemon already occupies the middle of the bed and sits on the channel bank, so the circles fit in the ground it leaves open.
 
-From the driveway, the layers run from the channel to the manzanita at the fence. From the street, they run from fuchsia to the basin to buckwheat, with the manzanita at the back. The street-edge fuchsia repeats the front bed's, so the two beds read as one yard. Showy Penstemon isn't used here: Calscape lists it for full sun only.
+From the driveway, the layers run from the channel to the manzanita at the fence. From the street, they run from fuchsia to the basin to buckwheat, with the manzanita at the back. Showy Penstemon isn't used here: Calscape lists it for full sun only.
 
 - **Mission Manzanita:** "excellent on south-facing chaparral exposures," and this bank drops south toward the channel. No summer water once established, and summer water at the crown causes root rot, so the circle stays 1 ft outside the lemon. Drawn at 7 ft, inside its 5–20 ft width: that is the largest circle that touches the fence and the north edge without entering the lemon's watered zone. A 10-ft circle would. Laurel Sumac is 20 ft wide, so it would cover the bed. Woollyleaf Ceanothus wants a moister, cooler slope and dries out here.
+- **California Buckwheat:** "dry slopes, berms, and raised planters with sharp drainage," and it is intolerant of soggy clay, so it stays out of the basin and 1 ft outside the lemon. The north edge at the street end is the sunny ground left beside the foot. Three circles fit there, and the cream flowers repeat the front bed's.
+- **Narrowleaf Milkweed:** the foot is the wet spot, the same job as the front basin. At 1.5 ft spacing the foot holds two staggered rows, four above and three below. The narrow channel above it stays bare cobble, and the lemon stops short of the foot.
+- **California Fuchsia:** the street edge repeats the front bed's, so the two beds read as one yard from the sidewalk. The open ground below the basin is about 2 ft deep, and the lowest buckwheat takes its north end, so three 2.5-ft circles fill the rest.
 - **Left out.** The lemon covers the channel bank, so the 3-ft monkeyflower band and a drift of three bush sunflowers no longer fit. The strip between the channel and the manzanita is too narrow for a drift of three.
 
 ### Zone 1.5 — Succession around the oak
