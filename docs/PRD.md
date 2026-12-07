@@ -485,7 +485,7 @@ The following genera are designated as keystone by the National Wildlife Federat
 | 6   | *Baccharis sarothroides*             | Desert Broom          | Large Shrub             | Yes      | Keystone genus (*Baccharis*); late-season nectar source; high caterpillar support         |
 | 7   | *Malosma laurina*                    | Laurel Sumac          | Large Shrub             | No       | Extremely high wildlife support in coastal sage scrub; evergreen structure                |
 | 8   | *Xylococcus bicolor*                 | Mission Manzanita     | Large Shrub             | Yes      | Dominant local manzanita (336 obs vs 39 for Eastwood); critical winter nectar; dense bird cover |
-| 9   | *Eriogonum fasciculatum*             | California Buckwheat  | Small Shrub             | Yes      | Keystone genus (*Eriogonum*); supports 50+ native bee species; top nectar source          |
+| 9   | *Eriogonum fasciculatum* var. *foliolosum* | Leafy California Buckwheat | Small Shrub | Yes | Keystone genus (*Eriogonum*); variety selected for Poway; supports 50+ native bee species; top nectar source; observation counts use the parent species |
 | 10  | *Salvia mellifera*                   | Black Sage            | Small Shrub             | Yes      | Keystone genus (*Salvia*); premier hummingbird and pollinator plant                       |
 | 11  | *Salvia apiana*                      | White Sage            | Small Shrub             | Yes      | Keystone genus; important pollinator plant; cultural significance                         |
 | 12  | *Artemisia californica*              | California Sagebrush  | Small Shrub             | Yes      | Keystone genus (*Artemisia*); defines coastal sage scrub; high caterpillar host           |

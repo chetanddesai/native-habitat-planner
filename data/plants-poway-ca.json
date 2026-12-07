@@ -1136,14 +1136,15 @@
   {
     "id": "eriogonum-fasciculatum",
     "commonNames": [
+      "Leafy California Buckwheat",
       "California Buckwheat"
     ],
-    "scientificName": "Eriogonum fasciculatum",
+    "scientificName": "Eriogonum fasciculatum var. foliolosum",
     "synonyms": [],
     "category": "small-shrub",
     "isKeystone": true,
     "wildlifeSpeciesSupported": 52,
-    "description": "A coastal sage scrub keystone whose long-lived inflorescences shift from cream to rust, offering nectar, pollen, and seed in sequence so generalist and specialist pollinators rarely hit a resource gap.",
+    "description": "Leafy California buckwheat (var. foliolosum), the variety of Eriogonum fasciculatum selected for Poway's coastal sage scrub. A keystone whose long-lived inflorescences shift from cream to rust, offering nectar, pollen, and seed in sequence so generalist and specialist pollinators rarely hit a resource gap.",
     "image": {
       "url": "",
       "attribution": "",
